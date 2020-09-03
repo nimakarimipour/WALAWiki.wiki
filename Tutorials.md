@@ -1,4 +1,4 @@
-# Tutorialss
+# Tutorials
 
 ## Core WALA Tutorial
 
