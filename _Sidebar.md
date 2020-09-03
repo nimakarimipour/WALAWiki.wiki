@@ -8,7 +8,7 @@
 #### Resources
 
 - **User Guide**
-  - [[Introductionn]]
+  - [[Introduction]]
   - [[Getting Started]]
   - [[Technical Overview]]
   - [[Troubleshooting]]
